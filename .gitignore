@@ -1,0 +1,9 @@
+# Runtime & personal config / logs
+config.json
+last-usage.json
+*.log
+CONVERSATION_ARCHIVE.md
+
+# Compiled binaries (download from Releases or run build.ps1)
+*.exe
+*.pdb
