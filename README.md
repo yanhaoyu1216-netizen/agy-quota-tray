@@ -18,8 +18,8 @@
 
 ## 快速使用
 
-1. 前往 [Releases](../../releases) 下载打包好的压缩包并解压，直接运行 `AgyQuotaTray.exe`（或按需将 `config.example.json` 复制为 `config.json`）。
-2. 如需自行从源码编译（仅需 Windows 自带 `.NET Framework 4` `csc.exe`）：
+1. **直接运行（推荐）**：前往右侧 [Releases](../../releases) 下载 `AgyQuotaTray-win64.zip` 并解压，双击 `AgyQuotaTray.exe` 即可运行（可选将 `config.example.json` 复制为 `config.json`）。
+2. **源码一键编译运行**：下载源码解压后，直接双击 `build.bat`，或在 PowerShell 中运行：
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\build.ps1
@@ -27,8 +27,6 @@ powershell -ExecutionPolicy Bypass -File .\build.ps1
 
 编译后会自动生成 `app.ico`、`AgyQuotaTray.exe` 以及桌面/开机自启快捷方式。
 
-## 关联知识库与硬件工程
+## 关联硬件工程
 
-- **统一导航（Truth Source）**：[SOURCE_OF_TRUTH.md](file:///C:/Users/28705/.gemini/antigravity/scratch/stm32h750-mac-screen/SOURCE_OF_TRUTH.md)
-- **软硬件排错复盘**：[踩坑与串口排错复盘.md](file:///C:/Users/28705/.gemini/antigravity/scratch/stm32h750-mac-screen/docs/踩坑与串口排错复盘.md)
-- **早期历史会话归档（只读参考，不作最新版本依据）**：[CONVERSATION_ARCHIVE.md](file:///C:/Users/28705/.gemini/antigravity/scratch/agy-quota-tray/CONVERSATION_ARCHIVE.md)
+- **STM32H750 800×480 副屏工程与踩坑文档**：[stm32h750-mac-screen](https://github.com/yanhaoyu1216-netizen/stm32h750-mac-screen)
